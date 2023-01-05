@@ -1,0 +1,7 @@
+# ***Patches:***
+## **EEK's Whiterun Patch**
+- Repositions and removes a few trees around the Whiterun market, and removes a floating piece of Hanging Moss
+
+
+## **JK's Skyrim Patch Fix**
+- Repositions and removes some trees that their patch missed
