@@ -8,7 +8,7 @@
 
 ## **Rodryk's Dragon Bridge + JK's Skyrim:**
 - ***This section requires the [Rodryks x JK's patch by somohexual](https://www.nexusmods.com/skyrimspecialedition/mods/50408)***
-- *** Do not use these patches (and the above patch) with The Great Cities of JK's North***
+- ***Do not use these patches (and the above patch) with The Great Cities of JK's North***
 - **Fixes**
 	- Repositions the lean marker in Old Bridge Goods
 	- Fixes the infinite lock on the Old Bridge Goods doors
