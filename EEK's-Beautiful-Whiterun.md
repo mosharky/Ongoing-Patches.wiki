@@ -20,8 +20,8 @@
 # ***Patches:***
 ## **Fixes**
 - Fixes the positioning of the smelter at the Skyforge
-- Fixed EEK_VegBasket.nif texture pathing/missing texture error
-- Re-enables the TundraScrub03 **(subjective)**
+- Fixed `EEK_VegBasket.nif` texture pathing/missing texture error
+- Re-enables the `TundraScrub03` **(subjective)**
 - Removes a duplicate gate
 - Disables two pine shrubs that clip through EEK's hunting station stairs
 - Disables 3 road chunk objects that look very out of place **(maybe subjective?)**
