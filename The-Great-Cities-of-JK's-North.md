@@ -43,26 +43,26 @@
 
 
 
-## **Rodryk's Dragon Bridge Combo Patch:**
+## **Rodryk's Dragon Bridge Combo Patch**
 - Might revisit this patch later
 - I tried to maintain Rodryk's original vision as much as I could while blending in most of TGC's Dragon Bridge
 - Many navmesh changes :(
 - Removed the additional farmhouse added by TGC/JK's (they both add a farmhouse in the same spot) and their respective NPC, and restored vanila rocks and such in that area
 - Removes the majority of objects and NPCs added by JK's, including horses, the smith, and the Old Bridge Goods store
-  - ### **Lux Orbis Patch:** 
+  - ### **Lux Orbis Patch** 
     - Under construction, too lazy
 
 
 
 
-## **Lux Orbis Patch:**
+## **Lux Orbis Patch**
 - Requires all Lux Orbis patches for the city mods in TGCoJN. My work derives off of theirs and mixes them accordingly
 - Removes, repositions, and replaces many lights and light markers quite thoroughly, and ensures the right patch between COTN and TGC wins (ex: COTN > TGC in Morthal, Dawnstar, Falkreath, but TGC Winterhold v4 > COTN)
 
 
 
 
-## **Lux Patch:**
+## **Lux Patch**
 - Requires all Lux patches for the city mods in TGCoJN. My work derives off of theirs and mixes them accordingly
 - I did not completely patch the houses that the TGCoJN patch fully reworks into the COTN aesthetic like Ulrik's House in Dawnstar and Erika's House in Morthal. This is because it would take too much time for me to figure out what Lux exactly does outside of light markers, and what GGUNiT's vision of what a Lux-reworked room should be like. The time it needs isn't worth it for two insignificant houses that probably no one will break into. Might ask him to take a look though.
 - Ensures the right Lux patch between COTN and TGC wins (COTN > TGC in Morthal, Dawnstar, Falkreath, but TGC Winterhold v4 > COTN)
@@ -70,7 +70,7 @@
 
 
 
-## **R's Farmhouse Positioning Patch:**
+## **R's Farmhouse Positioning Patch**
 - Repositions a few stone walls in Morthal to prevent clipping with these beautiful and patch loving meshes (i am too lazy to patch the meshes themselves someone please do it for me)
 
 
