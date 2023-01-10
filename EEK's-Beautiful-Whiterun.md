@@ -1,11 +1,13 @@
 # ***Addons:***
 ## **No Tree Circle Braziers**
 - Removes the braziers around the Kynareth tree
+- Removes the warming hands idle marker next to a brazier
 
 
 
 ## **No Tree Circle Braziers for Lux Orbis**
 - Removes the braziers around the Kynareth tree
+- Removes the warming hands idle marker next to a brazier
 - Removes light markers added by Lux Orbis. Choose between this or the normal version
 
 
@@ -25,6 +27,9 @@
 - Removes a duplicate gate
 - Disables two pine shrubs that clip through EEK's hunting station stairs
 - Disables 3 road chunk objects that look very out of place **(maybe subjective?)**
+- Renames EEK's added guards to "Whiterun Guard"
+- Removes Callon's hunting AI package due to him fighting the whiterun guards
+- Fixes navmesh around a crate
 
 
 ## **Fortified Whiterun Patch**
@@ -41,4 +46,5 @@
 - Fixes an issue in the official Lux Orbis patch for EEK's Whiterun where it doesn't forward EEK disabling a fire at the Skyforge, and instead re-enables it
 
 
-
+## **SunHelm Patch**
+- Moves the well bucket to fit EEK's new well mesh
