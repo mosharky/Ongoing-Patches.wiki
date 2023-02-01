@@ -17,7 +17,7 @@
 ## **Happy Little Trees - Snow Pine Priority**
 - Adds Happy Little Trees's Snow Pine settings in an ESP, so you can have a mod that uses an ESP for its settings and model file-paths. For example, with NotWL and I think Ulvenwald, you can use this ESP to overwrite their model changes to snow pines. 
 
-## **ArteFakes Stripped addon**
+## **ArteFakes Stripped**
 - Makes ArteFakes *just* a unique weapon model replacer, and re-applies vanilla balancing, keywords, flags and recipes
 - Fixes a few very minor bugs
 - Adds the "Briarheart Gais" axe to leveled lists
