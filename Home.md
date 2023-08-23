@@ -1,6 +1,6 @@
 Welcome to the wiki! This is where I go in-depth with every single patch/fix I've made so far. Happy reading!
 
-## Navigation:
+## Navigation
 - [EEK's Beautiful Whiterun](https://github.com/mosharky/Ongoing-Patches/wiki/EEK's-Beautiful-Whiterun)
 - [JK's Skyrim](https://github.com/mosharky/Ongoing-Patches/wiki/JK's-Skyrim)
 - [Rodryk's Dragon Bridge](https://github.com/mosharky/Ongoing-Patches/wiki/Rodryk's-Dragon-Bridge)
