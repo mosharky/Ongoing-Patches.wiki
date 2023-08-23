@@ -1,5 +1,5 @@
 # ***Patches:***
-## **Fixes**
+## **Fixes** (INTEGRATED INTO MAIN PATCH MOD NOW)
 - **Dragon Bridge:**
     - Moves the three horses added by JK's to be in proper positioning that doesn't block paths and looks much better
     - Removes some weird looking road chunks (**subjective edit**, not necessarily a problem, and has nothing to do with TGCoJN, just a bit ugly lol)
